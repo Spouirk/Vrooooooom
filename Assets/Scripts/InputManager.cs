@@ -58,7 +58,7 @@ public class InputManager : MonoBehaviour
         return rotationAngle;
     }
 
-    void Update()
+    void FixedUpdate()
     {
         float rotation = RewindAngle();
         if (rewindDetectionTimer > 0)

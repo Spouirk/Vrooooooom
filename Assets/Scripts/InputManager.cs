@@ -75,10 +75,10 @@ public class InputManager : MonoBehaviour
         if(accelerateAction.IsPressed() && rewindDetectionTimer<= 0)
         {
             accelerating = true;
-            carController.Accelerate();
+            //carController.Accelerate();
         }
-        carController.KillOrthogonalVelocity();
-        carController.Steer(moveAction.ReadValue<float>(), accelerating);
+        //carController.KillOrthogonalVelocity();
+        //carController.Steer(moveAction.ReadValue<float>(), accelerating);
         carController.UpdateSFX();
     }
 }

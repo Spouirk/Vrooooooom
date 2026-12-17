@@ -30,6 +30,7 @@ public class CarController : MonoBehaviour
     [SerializeField] private float screechVolume;
     [SerializeField] private float screechPitch;
     [SerializeField] private AudioSource refuelAudioSource;
+    [SerializeField] private SerialHandler carduino;
     private float currentEnergy;
     private float rotationAngle = 0;
     private int isInGrass;
@@ -121,13 +122,17 @@ public class CarController : MonoBehaviour
         if (currentEnergy > maxEnergy/2f)
         {
             displayColor = new Color(0, 255, 0);
+            carduino.SetLed(0);
         } else if (currentEnergy > maxEnergy/5f)
         {
             // WHY THE FUCK DON'T YOU ACCEPT 3 FUCKING COLOR CHANNELS ??? TIM SWEENEY IS HELLA BETTER THAN YOU
+            // ACTUALLY TIM SWEENEY IS A MENTAL CRAZY PIECE OF SHIT BUT MY ARGUMENT STANDS
             displayColor = new Color(255, 130, 0);
+            carduino.SetLed(1);
         } else
         {
             displayColor = new Color(255, 0, 0);
+            carduino.SetLed(2);
         }
             energySliderColor.color = displayColor;
             energyText.color = displayColor;

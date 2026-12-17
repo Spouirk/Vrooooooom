@@ -14014,6 +14014,7 @@ MonoBehaviour:
   screechVolume: 0.3
   screechPitch: 0.5
   refuelAudioSource: {fileID: 1934536745}
+  carduino: {fileID: 1995075388}
 --- !u!70 &1934536739
 CapsuleCollider2D:
   m_ObjectHideFlags: 0
@@ -14785,6 +14786,53 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!1 &1995075386
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1995075387}
+  - component: {fileID: 1995075388}
+  m_Layer: 0
+  m_Name: Serial
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1995075387
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1995075386}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 437.37408, y: 154.34209, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1995075388
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1995075386}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a74a1033bb013404592fc1b2336f4ff3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SerialHandler
+  serialPort: COM7
+  baudrate: 115200
+  carController: {fileID: 1934536738}
 --- !u!1 &1996392232
 GameObject:
   m_ObjectHideFlags: 0
@@ -16220,3 +16268,4 @@ SceneRoots:
   - {fileID: 1893342364}
   - {fileID: 127709193}
   - {fileID: 1682454313}
+  - {fileID: 1995075387}

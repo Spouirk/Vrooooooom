@@ -101,7 +101,7 @@ public class SerialHandler : MonoBehaviour
 				break;
 
 			case "recharge":
-				//Debug.Log("Recharge " + arguments[0]);
+				
 				break;
 			
 			case "accelerate":
